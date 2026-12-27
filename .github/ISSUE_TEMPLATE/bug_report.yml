@@ -1,0 +1,42 @@
+name: Report a bug
+description: Something isn't working the way it should
+labels: ["bug", "status: received"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sorry something's broken! The more detail you can give, the faster I can fix it. Please don't paste anything private, like account emails or passwords.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the exact error message if there was one.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What were you doing when it happened?
+      placeholder: e.g. I opened the dashboard, clicked Connect Google Sheets, then...
+    validations:
+      required: false
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options:
+        - Chrome
+        - Firefox (desktop)
+        - Firefox for Android
+        - Edge, Brave, Opera or another Chromium browser
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: FandomGobbler version
+      description: Shown on the extension's Help page, or in your browser's extensions list.
+      placeholder: e.g. 3.20.6
+    validations:
+      required: false

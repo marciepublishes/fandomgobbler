@@ -1,0 +1,32 @@
+name: Request a feature
+description: Suggest something new for FandomGobbler
+labels: ["feature request", "status: received"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to suggest something! Please check the open issues first. If someone already asked for the same thing, add a 👍 reaction to it instead, since that helps me see what people want most.
+  - type: textarea
+    id: request
+    attributes:
+      label: What would you like FandomGobbler to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: How would it help your reading workflow?
+    validations:
+      required: false
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Which browser do you mostly use FandomGobbler in?
+      options:
+        - Chrome
+        - Firefox (desktop)
+        - Firefox for Android
+        - Edge, Brave, Opera or another Chromium browser
+        - Other
+    validations:
+      required: false
